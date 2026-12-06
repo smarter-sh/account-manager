@@ -12,7 +12,7 @@ updates:
       - "javascript"
       - "automated pr"
     schedule:
-      interval: "quarterly"
+      interval: "semiannually"
     target-branch: "alpha"
   - package-ecosystem: "github-actions"
     directory: "/.github"
