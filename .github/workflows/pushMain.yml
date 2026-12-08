@@ -2,6 +2,8 @@
 #---------------------------------------------------------
 # - Create a semantical release
 # - Merge main into next, alpha, beta, and next-major
+#   (.github/actions/merge-branch: a plain merge, which fails on a conflict
+#   in the code, for a person to merge by hand)
 #---------------------------------------------------------
 name: Push to main
 
